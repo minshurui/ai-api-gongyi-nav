@@ -46,6 +46,7 @@
 | 40 | CHH | [CHH](https://api.chhlink.xyz/register?aff=4UFN5ZCRNDKV) |  | 进群领50刀。 | 2026-07-28 |
 | 41 | gorouter | [gorouter](https://gorouter.app/sign-up?aff=GvWs) | 注册赠送; Claude | 需要使用 GitHub 注册，注册赠送70刀，可使用 Claude。 | 2026-07-29 |
 | 42 | modelport | [modelport](https://modelport.link/register?aff=KXEDZYFPJTH6) | GPT | 进群联系管理员可领取官倍 ¥3 站内体验额度，GPT 0.1x。 | 2026-07-30 |
+| 52 | 硅基流动 | [硅基流动（含邀请链接）](https://cloud.siliconflow.cn/i/R9ROBqfm) | 注册赠送; 邀请; 限时活动 | 新用户注册实名共 ¥32 代金券（认证专享礼 ¥16 活动中心手动领取 + 邀请券 ¥16 自动到账），PC 端实名，至 2026-12-31，到期后可移除；官方核验：https://www.siliconflow.cn/developer-talk/od7wj9rr23p95uhihmhrombp | 2026-12-29 |
 | 43 | JuCodex | [JuCodex](https://jucodex.com/register?aff=6PXc) | 注册赠送; GPT; Codex | 注册赠送3刀，GPT 0.05x。 | 2026-07-30 |
 | 44 | NexaRelay | [NexaRelay](https://api.nexarelay.com/register?aff=RVTTQ4NBGE6X) | 注册赠送 | 注册赠送3刀，0.2x 倍率，相当于15刀额度。 | 2026-07-30 |
 | 45 | 云核 | [云核](https://api.yunhe.one/sign-up?aff=fPZa) |  | 注册送4刀，试营业plus 0.08倍率 | 2026-08-05 |
